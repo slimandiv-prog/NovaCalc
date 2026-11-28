@@ -3,6 +3,7 @@
 A clean, lightweight calculator built with plain HTML, CSS, and JavaScript. No frameworks, no dependencies.
 
 ![NovaCalc screenshot](File.jpg)
+**Live demo:** https://slimandiv-prog.github.io/NovaCalc/
 
 ## Features
 
